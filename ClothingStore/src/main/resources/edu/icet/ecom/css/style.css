@@ -1,0 +1,28 @@
+.login-pane {
+    -fx-background-color: linear-gradient(to bottom right, #6a11cb, #2575fc);
+}
+
+.login-title {
+    -fx-font-size: 24px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.jfx-text-field, .jfx-password-field {
+    -fx-pref-width: 250px;
+}
+
+.login-btn {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2575fc;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-cursor: hand;
+}
+
+.status-label {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+

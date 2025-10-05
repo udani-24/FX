@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.Label?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="edu.icet.ecom.controller.ReportsController"
+            prefWidth="800" prefHeight="500"
+            style="-fx-background-color: #f9f9f9; -fx-padding: 20;">
+
+    <Label text="Reports Section" layoutX="300" layoutY="50" style="-fx-font-size: 20px;"/>
+
+    <JFXButton text="Generate Products Report"
+               layoutX="300" layoutY="150"
+               onAction="#generateProductReport"
+               style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+</AnchorPane>
